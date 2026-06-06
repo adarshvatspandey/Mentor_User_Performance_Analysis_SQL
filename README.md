@@ -3,6 +3,7 @@
 ## 📌 Project Overview
 
 This project analyzes user submission data from a coding mentor platform using PostgreSQL. The objective is to evaluate user performance, identify top performers, measure user engagement, and generate daily and weekly leaderboards.
+![image](https://github.com/adarshvatspandey/Mentor_User_Performance_Analysis_SQL/blob/3cd97a8a3b35c04ac506f95532e90f5748a624ec/Datasets.png)
 
 The dataset contains information about users, questions attempted, points earned, and submission timestamps.
 
